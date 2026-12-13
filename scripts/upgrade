@@ -33,7 +33,7 @@ ynh_script_progression "Upgrading source files..."
 ynh_setup_source --dest_dir="$install_dir" --keep=".env storage/oauth-private.key storage/oauth-public.key storage/private_uploads public/uploads"
 
 # setup page tries to access https://$domain$path/.env and fails on self signed certs
-ynh_replace --file="$install_dir/app/Http/Controllers/SettingsController.php" \
+ynh_replace --file="$install_dir/app/Http/Controllers/Api/SettingsController.php" \
 	--match="->get(URL::to('.env'))" \
 	--replace="->withoutVerifying()->get(URL::to('.env'))"
 

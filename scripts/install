@@ -23,9 +23,9 @@ ynh_script_progression "Setting up source files..."
 ynh_setup_source --dest_dir="$install_dir"
 
 # setup page tries to access https://$domain$path/.env and fails on self signed certs
-ynh_replace --file="$install_dir/app/Http/Controllers/SettingsController.php" \
-	--match="->get(URL::to('.env'))" \
-	--replace="->withoutVerifying()->get(URL::to('.env'))"
+#ynh_replace --file="$install_dir/app/Http/Controllers/SettingsController.php" \
+#	--match="->get(URL::to('.env'))" \
+#	--replace="->withoutVerifying()->get(URL::to('.env'))"
 
 #=================================================
 # ADD A CONFIGURATION

@@ -7,7 +7,7 @@ name = "Snipe-IT"
 description.en = "Manage assets for IT operations"
 description.fr = "Gestionnaire de ressources informatiques"
 
-version = "8.8.7~ynh1"
+version = "8.8.8~ynh1"
 
 maintainers = []
 
@@ -52,8 +52,8 @@ ram.runtime = "50M"
 [resources]
     [resources.sources]
     [resources.sources.main]
-    url = "https://github.com/snipe/snipe-it/archive/refs/tags/v8.8.7.tar.gz"
-    sha256 = "ea9c72932a6ba331acb35368c9c03f047e5b0434eea1f695fe8ea489a8472df4"
+    url = "https://github.com/snipe/snipe-it/archive/refs/tags/v8.8.8.tar.gz"
+    sha256 = "5392485a950829209a2051d24f02a26c3ef2111587953d43273e20ba8ed1ea13"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
